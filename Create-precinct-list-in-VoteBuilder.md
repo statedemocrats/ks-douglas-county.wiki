@@ -14,7 +14,7 @@ First select the county:
 Then select the precinct:
 ![select precinct](https://statedemocrats.us/kansas/douglas/img/votebuilder/create-list-select-precinct.png)
 
-Then scroll down the page to the Target box.
+Then scroll down the page to the Targets box.
 
 Select the 2018 Volunteer Recruitment target checkbox:
 ![select target](https://statedemocrats.us/kansas/douglas/img/votebuilder/create-list-select-target.png)
@@ -49,7 +49,7 @@ Saving the list as a search allows you to easily find it again later, with any u
 Click the "Save List As" button:
 ![save list as](https://statedemocrats.us/kansas/douglas/img/votebuilder/create-list-save-as-search.png)
 
-*IMPORTANT* Save the list as a search with the same name as you did when you created the PDF. Save it in the same folder as all the saved searches for this target.
+*IMPORTANT* Save the list as a search with the same name as you did when you created the PDF. Save it in the same folder as all the saved searches for this target. If you don't have permission to an existing folder, create a new folder and save all your precinct target lists there. They can be moved later.
 ![saved search name](https://statedemocrats.us/kansas/douglas/img/votebuilder/create-list-saved-search-name.png)
 
 ## Download the PDF
@@ -57,4 +57,8 @@ Click the "Save List As" button:
 Navigate back to the Main Menu. Click on the My PDF Files link:
 ![download pdf](https://statedemocrats.us/kansas/douglas/img/votebuilder/create-list-download-pdf.png)
 
+You can choose to create all your lists first, and then download all the PDFs as a single .zip file. Or download each PDF individually. It's up to you.
+
 ## Upload to Google Drive
+
+The Google Drive folder permissions should allow you to place each PDF in the proper ward / precinct folder. If you have problems, contact Peter.
