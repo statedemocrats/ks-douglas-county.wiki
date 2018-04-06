@@ -2,10 +2,59 @@ This how-to describes the process for creating a volunteer recruitment walklist 
 
 ## Create a list
 
+Once you have logged in to VoteBuilder, click the "Create A New List" link on the Main Menu page.
+
+The criteria you want for the new list are Precinct and Target.
+
+The Precinct selection is under the "Home Districts" box.
+
+First select the county:
+![select county](https://statedemocrats.us/kansas/douglas/img/votebuilder/create-list-select-county.png)
+
+Then select the precinct:
+![select precinct](https://statedemocrats.us/kansas/douglas/img/votebuilder/create-list-select-precinct.png)
+
+Then scroll down the page to the Target box.
+
+Select the 2018 Volunteer Recruitment target checkbox:
+![select target](https://statedemocrats.us/kansas/douglas/img/votebuilder/create-list-select-target.png)
+
+Now, on the right hand side you can Preview the results:
+![select target](https://statedemocrats.us/kansas/douglas/img/votebuilder/create-list-preview-results.png)
+
+If the preview results count looks sane, go ahead and click "Run Search".
+
 ## Create the PDF
+
+On the My List results page, click the "Print" icon in the upper left.
+
+You'll be prompted to select a Format and Script. Choose the Generic options.
+
+The important part is naming the PDF. The convention we use is `precinct-N-target-name`.
+![create pdf](https://statedemocrats.us/kansas/douglas/img/votebuilder/create-list-create-pdf.png)
+
+Leave all the rest of the default selections as-is.
+
+Then scroll down to the bottom of the page and click "Next".
+
+You should receive confirmation that your PDF creation is underway. It will happen in the background while you save the search.
+
+Navigate back to your list:
+![navigate to list](https://statedemocrats.us/kansas/douglas/img/votebuilder/create-list-navigate-to-list.png)
 
 ## Save the list as a Search
 
+Saving the list as a search allows you to easily find it again later, with any updates to the results that have happened in the interim.
+
+Click the "Save List As" button:
+![save list as](https://statedemocrats.us/kansas/douglas/img/votebuilder/create-list-save-as-search.png)
+
+*IMPORTANT* Save the list as a search with the same name as you did when you created the PDF. Save it in the same folder as all the saved searches for this target.
+![saved search name](https://statedemocrats.us/kansas/douglas/img/votebuilder/create-list-saved-search-name.png)
+
 ## Download the PDF
+
+Navigate back to the Main Menu. Click on the My PDF Files link:
+![download pdf](https://statedemocrats.us/kansas/douglas/img/votebuilder/create-list-download-pdf.png)
 
 ## Upload to Google Drive
