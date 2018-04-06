@@ -32,7 +32,7 @@ On the My List results page, click the "Print" icon in the upper left.
 
 You'll be prompted to select a Format and Script. Choose the Generic options.
 
-The important part is naming the PDF. The convention we use is `precinct-N-target-name`.
+**The important part is naming the PDF.** The convention we use is `precinct-N-target-name`.
 ![create pdf](https://statedemocrats.us/kansas/douglas/img/votebuilder/create-list-create-pdf.png)
 
 Leave all the rest of the default selections as-is.
@@ -51,7 +51,7 @@ Saving the list as a search allows you to easily find it again later, with any u
 Click the "Save List As" button:
 ![save list as](https://statedemocrats.us/kansas/douglas/img/votebuilder/create-list-save-as-search.png)
 
-*IMPORTANT* Save the list as a search with the same name as you did when you created the PDF. Save it in the same folder as all the saved searches for this target. If you don't have permission to an existing folder, create a new folder and save all your precinct target lists there. They can be moved later.
+**IMPORTANT** Save the list as a search with the same name as you did when you created the PDF. Save it in the same folder as all the saved searches for this target. If you don't have permission to an existing folder, create a new folder and save all your precinct target lists there. They can be moved later.
 ![saved search name](https://statedemocrats.us/kansas/douglas/img/votebuilder/create-list-saved-search-name.png)
 
 ## Download the PDF
