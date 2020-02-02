@@ -4,9 +4,9 @@ This tutorial uses the "Volunteer Recruitment" Target criterion for creating the
 
 ## Create a list
 
-Once you have logged in to VoteBuilder, click the "Create A New List" link on the Main Menu page.
+Once you have logged in to VoteBuilder, click the [Create A List](https://www.votebuilder.org/CreateAList.aspx) link on the Main Menu page.
 
-The criteria you want for the new list are Precinct and Target.
+The search criteria you want for the new list are Precinct and Target.
 
 The Precinct selection is under the "Home Districts" box.
 
@@ -20,7 +20,7 @@ Then select the precinct:
 
 Then scroll down the page to the Targets box.
 
-Select the 2018 Volunteer Recruitment target checkbox:
+Select the current year's Volunteer Recruitment target checkbox:
 
 ![select target](https://statedemocrats.us/kansas/douglas/img/votebuilder/create-list-select-target.png)
 
