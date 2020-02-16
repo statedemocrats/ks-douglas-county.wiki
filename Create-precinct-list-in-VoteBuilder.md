@@ -38,7 +38,7 @@ You'll be prompted to select a Format and Script. Choose the Generic options.
 
 **The important part is naming the PDF.** The convention we use is `precinct-N-target-name-year`.
 
-![create pdf](https://statedemocrats.us/kansas/douglas/img/votebuilder/create-list-create-pdf.png)
+![create pdf](images/vb-print-vol-recruitment.png)
 
 Leave all the rest of the default selections as-is.
 
