@@ -36,6 +36,17 @@ On the My List results page, click the "Print" icon in the upper left.
 
 You'll be prompted to select a Format and Script. Choose the Generic options.
 
+### All Voters
+
+If you are creating an "all voters" list with zero Targets attached to the search, you should probably omit the map.
+
+![create all voters pdf](images/vb-print-all-voters.png)
+![create all voters no map pdf](images/vb-print-all-voters-no-map.png)
+
+**The important part is naming the PDF** The convention is `precinct-N-all-voters`.
+
+### Voters with Targets
+
 **The important part is naming the PDF.** The convention we use is `precinct-N-target-name-year`.
 
 ![create pdf](images/vb-print-vol-recruitment.png)
