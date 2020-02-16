@@ -1,6 +1,6 @@
 This tutorial describes the process for creating a volunteer recruitment walklist from VoteBuilder. The intended user of this list is a Precinct Committeeperson. We create lists for all precincts in the county, and place them in a restricted Google drive folder structure. This makes is easy for Committeepeople to download a list without needing to navigate VoteBuilder directly. When they are done with the paper, then they can return the marked up walklist to the Data Wrangler Guild to do the data entry.
 
-This tutorial uses the "Volunteer Recruitment" Target criterion for creating the list, but the same process applies to any other target. The naming convention for PDF files and saved searches should reflect the target name. See below for details.
+*This tutorial uses the "Volunteer Recruitment" Target criterion for creating the list, but the same process applies to any other target. The naming convention for PDF files and saved searches should reflect the target name. See below for details.*
 
 ## Create a list
 
@@ -36,7 +36,7 @@ On the My List results page, click the "Print" icon in the upper left.
 
 You'll be prompted to select a Format and Script. Choose the Generic options.
 
-**The important part is naming the PDF.** The convention we use is `precinct-N-target-name`.
+**The important part is naming the PDF.** The convention we use is `precinct-N-target-name-year`.
 
 ![create pdf](https://statedemocrats.us/kansas/douglas/img/votebuilder/create-list-create-pdf.png)
 
